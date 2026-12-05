@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 34" width="880" height="34" role="img" aria-label="Eight-petal floral filigree divider">
+  <defs>
+    <linearGradient id="line-l-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a8864e" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#a8864e" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#b82342" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="line-r-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b82342" stop-opacity="0.62"/>
+      <stop offset="35%" stop-color="#a8864e" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#a8864e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="core-glow-l" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b82342" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#a8864e" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes driftA {
+      0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      18% { opacity: 0.85; }
+      82% { opacity: 0.75; }
+      100% { transform: translate(-115px, 5px) rotate(-32deg); opacity: 0; }
+    }
+    @keyframes driftB {
+      0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.75; }
+      80% { opacity: 0.65; }
+      100% { transform: translate(110px, -4px) rotate(28deg); opacity: 0; }
+    }
+    .glow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 4.6s ease-in-out infinite;
+    }
+    .orbit {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: slowSpin 38s linear infinite;
+    }
+    .petal-a {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: driftA 9.5s ease-in-out infinite;
+    }
+    .petal-b {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: driftB 11s ease-in-out infinite 2.4s;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .orbit, .petal-a, .petal-b { animation: none; }
+    }
+  </style>
+
+  <rect x="32" y="16.5" width="382" height="1" fill="url(#line-l-l)"/>
+  <rect x="466" y="16.5" width="382" height="1" fill="url(#line-r-l)"/>
+
+  <circle cx="386" cy="17" r="1.5" fill="#a8864e" opacity="0.55"/>
+  <circle cx="494" cy="17" r="1.5" fill="#a8864e" opacity="0.55"/>
+
+  <g transform="translate(440, 17)">
+    <circle cx="0" cy="0" r="15" fill="url(#core-glow-l)" class="glow"/>
+    <g class="orbit">
+      <circle cx="0" cy="0" r="11" fill="none" stroke="#a8864e" stroke-opacity="0.38" stroke-width="0.75" stroke-dasharray="1.5 3.5"/>
+    </g>
+    <path d="M0 -9 L1.6 -2.2 L9 0 L1.6 2.2 L0 9 L-1.6 2.2 L-9 0 L-1.6 -2.2 Z" fill="#24292f" fill-opacity="0.82"/>
+    <path d="M-5.5 -5.5 L-1.1 -1.1 L5.5 -5.5 L1.1 0 L5.5 5.5 L0 1.1 L-5.5 5.5 L-1.1 0 Z" fill="#a8864e" fill-opacity="0.78"/>
+    <circle cx="0" cy="0" r="2.2" fill="#b82342"/>
+  </g>
+
+  <g transform="translate(415, 13)">
+    <path class="petal-a" d="M0 0 C3 -2.5 7 -1.5 8 1 C5.5 3.5 1.5 2.5 0 0 Z" fill="#b82342" fill-opacity="0.8"/>
+  </g>
+  <g transform="translate(465, 20)">
+    <path class="petal-b" d="M0 0 C3 -2 6.5 -1 7.5 1.2 C5 3.2 1.2 2.2 0 0 Z" fill="#b5945b" fill-opacity="0.8"/>
+  </g>
+</svg>
