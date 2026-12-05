@@ -1,101 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 188" width="880" height="188" role="img" aria-label="Hongyu Zhang (@Shallow-dusty) — AI Agent Tooling &amp; Developer Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Shallow-dusty — Zhang Hongyu">
   <defs>
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg-d2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="58%" stop-color="#11161f"/>
-      <stop offset="100%" stop-color="#141b26"/>
+      <stop offset="55%" stop-color="#10151d"/>
+      <stop offset="100%" stop-color="#131924"/>
     </linearGradient>
-    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.9"/>
-      <stop offset="48%" stop-color="#58a6ff" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="grid-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85"/>
-    </linearGradient>
-    <mask id="right-fade-dark">
-      <rect x="460" y="0" width="420" height="188" fill="url(#grid-fade-dark)"/>
-    </mask>
-    <pattern id="dots-dark" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363d"/>
-    </pattern>
-    <radialGradient id="glow-dark" cx="82%" cy="48%" r="36%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#3fb950" stop-opacity="0.06"/>
+    <radialGradient id="halo-d2" cx="82%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#a5d6ff" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="card-clip-dark">
-      <rect x="1" y="1" width="878" height="186" rx="12"/>
+    <radialGradient id="warm-d2" cx="77%" cy="54%" r="16%">
+      <stop offset="0%" stop-color="#f0c674" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon-d2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#8b949e" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#c9d1d9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8b949e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arc-d2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#a5d6ff" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#f0c674" stop-opacity="0.7"/>
+    </linearGradient>
+    <clipPath id="clip-d2">
+      <rect x="1" y="1" width="878" height="178" rx="12"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#card-clip-dark)">
-    <!-- Base canvas -->
-    <rect x="0" y="0" width="880" height="188" fill="url(#bg-dark)"/>
-    <rect x="0" y="0" width="880" height="188" fill="url(#glow-dark)"/>
+  <g clip-path="url(#clip-d2)">
+    <rect x="0" y="0" width="880" height="180" fill="url(#bg-d2)"/>
+    <rect x="0" y="0" width="880" height="180" fill="url(#halo-d2)"/>
+    <rect x="0" y="0" width="880" height="180" fill="url(#warm-d2)"/>
 
-    <!-- Architectural dot grid on right -->
-    <rect x="460" y="0" width="420" height="188" fill="url(#dots-dark)" mask="url(#right-fade-dark)"/>
-
-    <!-- Subtle top accent hairline -->
-    <rect x="0" y="0" width="520" height="2" fill="url(#accent-line-dark)"/>
-
-    <!-- Right-side minimal upstream-merge / agent-routing graph -->
-    <g transform="translate(636, 26)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="0" y1="68" x2="202" y2="68" stroke="#262c36" stroke-width="1"/>
-      <line x1="36" y1="22" x2="188" y2="22" stroke="#262c36" stroke-width="1" stroke-dasharray="3 4"/>
-      <line x1="36" y1="114" x2="188" y2="114" stroke="#262c36" stroke-width="1" stroke-dasharray="3 4"/>
-
-      <!-- Branch curves -->
-      <path d="M 24 68 C 52 68, 52 22, 84 22 L 138 22 C 164 22, 164 68, 188 68" stroke="#58a6ff" stroke-opacity="0.6" stroke-width="1.5"/>
-      <path d="M 48 68 C 72 68, 74 114, 104 114 L 146 114 C 166 114, 168 68, 188 68" stroke="#3fb950" stroke-opacity="0.7" stroke-width="1.5"/>
-      <path d="M 24 68 L 188 68" stroke="#8b949e" stroke-opacity="0.45" stroke-width="1.5"/>
-
-      <!-- Nodes -->
-      <circle cx="24" cy="68" r="4" fill="#0d1117" stroke="#8b949e" stroke-width="1.6"/>
-      <circle cx="84" cy="22" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.6"/>
-      <circle cx="138" cy="22" r="3.5" fill="#58a6ff"/>
-      <circle cx="104" cy="114" r="3.5" fill="#0d1117" stroke="#3fb950" stroke-width="1.6"/>
-      <circle cx="146" cy="114" r="3.5" fill="#3fb950"/>
-      <circle cx="188" cy="68" r="5" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
-      <circle cx="188" cy="68" r="2" fill="#3fb950"/>
-
-      <!-- Micro technical coordinates -->
-      <text x="200" y="12" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681" letter-spacing="0.8">MAIN // MERGED</text>
-      <text x="200" y="136" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681" letter-spacing="0.8">LOCAL-FIRST · SAFE</text>
+    <!-- Fine ambient dust / starlight particles (right hemisphere) -->
+    <g fill="#c9d1d9">
+      <circle cx="578" cy="36" r="0.8" opacity="0.22"/>
+      <circle cx="614" cy="144" r="0.9" opacity="0.20"/>
+      <circle cx="652" cy="58" r="1.1" opacity="0.35"/>
+      <circle cx="680" cy="24" r="0.8" opacity="0.24"/>
+      <circle cx="720" cy="158" r="1.0" opacity="0.28"/>
+      <circle cx="758" cy="30" r="1.15" opacity="0.45"/>
+      <circle cx="804" cy="50" r="0.9" opacity="0.32"/>
+      <circle cx="830" cy="136" r="1.0" opacity="0.30"/>
+      <circle cx="844" cy="70" r="0.8" opacity="0.24"/>
+      <circle cx="606" cy="94" r="0.7" opacity="0.18"/>
+      <circle cx="692" cy="128" r="0.8" opacity="0.22"/>
     </g>
 
-    <!-- Eyebrow status line -->
-    <circle cx="44" cy="40" r="3.8" fill="#3fb950"/>
-    <text x="56" y="44" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#8b949e" letter-spacing="1.4">SHALLOW-DUSTY  /  AI AGENT TOOLING &amp; SYSTEMS</text>
+    <!-- Minimalist celestial / horizon-arc emblem (centered vertically with symmetrical margin) -->
+    <g transform="translate(728, 90)" fill="none">
+      <circle cx="0" cy="0" r="74" stroke="#30363d" stroke-width="0.9" stroke-opacity="0.8"/>
+      <circle cx="0" cy="0" r="50" stroke="#30363d" stroke-width="0.9" stroke-dasharray="2 5" stroke-opacity="0.9"/>
+      <circle cx="0" cy="0" r="28" stroke="url(#arc-d2)" stroke-width="1.25"/>
 
-    <!-- Primary name + handle (single text element with tspan for cross-OS font safety) -->
-    <text x="40" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Hongyu Zhang<tspan dx="16" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#6e7681" letter-spacing="0">@Shallow-dusty</tspan></text>
+      <!-- Fine horizon baseline & meridian -->
+      <line x1="-126" y1="0" x2="104" y2="0" stroke="url(#horizon-d2)" stroke-width="0.9"/>
+      <line x1="0" y1="-64" x2="0" y2="64" stroke="#30363d" stroke-width="0.8" stroke-opacity="0.55"/>
 
-    <!-- Value proposition subtitle -->
-    <text x="40" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9ca6b3">Building local-first AI agent tools, MCP workflows &amp; cross-platform dev utilities.</text>
+      <!-- Sweeping horizon arc -->
+      <path d="M -86 24 Q -16 -52 76 -16" stroke="url(#arc-d2)" stroke-width="1.25" stroke-linecap="round"/>
 
-    <!-- Restrained tech pills -->
-    <g transform="translate(40, 138)" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500">
-      <rect x="0" y="0" width="52" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="26" y="15.5" text-anchor="middle" fill="#c9d1d9">Rust</text>
-
-      <rect x="60" y="0" width="40" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="80" y="15.5" text-anchor="middle" fill="#c9d1d9">Go</text>
-
-      <rect x="108" y="0" width="88" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="152" y="15.5" text-anchor="middle" fill="#c9d1d9">TypeScript</text>
-
-      <rect x="204" y="0" width="64" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="236" y="15.5" text-anchor="middle" fill="#c9d1d9">Python</text>
-
-      <rect x="276" y="0" width="152" height="24" rx="6" fill="#132219" stroke="#238636" stroke-opacity="0.6" stroke-width="1"/>
-      <text x="352" y="15.5" text-anchor="middle" fill="#56d364">Open-Source Builder</text>
+      <!-- Focal points -->
+      <circle cx="0" cy="0" r="3" fill="#f0f6fc"/>
+      <circle cx="0" cy="0" r="7" stroke="#79c0ff" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="46" cy="-26" r="2.5" fill="#f0c674"/>
+      <circle cx="-39" cy="-32" r="2" fill="#0d1117" stroke="#79c0ff" stroke-width="1.3"/>
+      <circle cx="29" cy="41" r="1.8" fill="#0d1117" stroke="#8b949e" stroke-width="1.2"/>
     </g>
+
+    <!-- Left quiet editorial typography -->
+    <text x="44" y="46" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#6e7681" letter-spacing="2.2">ZHANG HONGYU</text>
+
+    <text x="42" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="600" fill="#f0f6fc" letter-spacing="-0.8">Shallow-dusty</text>
+
+    <text x="44" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9ca6b3">Small sharp tools, local-first software &amp; AI agent craft.</text>
+
+    <line x1="44" y1="136" x2="296" y2="136" stroke="#21262d" stroke-width="1"/>
+    <text x="44" y="155" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#7d8590" letter-spacing="0.4">rust  ·  go  ·  typescript  ·  python  ·  kotlin</text>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="1" y="1" width="878" height="186" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="178" rx="12" fill="none" stroke="#262c36" stroke-width="1"/>
 </svg>
