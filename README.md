@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Shallow-dusty — Zhang Hongyu" src="./assets/banner-light.svg" width="100%" />
+  <img alt="Fluoxetine Roselle (@Shallow-dusty)" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
 <br />

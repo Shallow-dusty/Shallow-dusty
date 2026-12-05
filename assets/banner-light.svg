@@ -1,77 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Shallow-dusty — Zhang Hongyu">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Fluoxetine Roselle (@Shallow-dusty)">
   <defs>
-    <linearGradient id="bg-l2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg-l3" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#fbfcfe"/>
-      <stop offset="100%" stop-color="#f4f7fb"/>
+      <stop offset="55%" stop-color="#fcfcfd"/>
+      <stop offset="100%" stop-color="#f7f5f8"/>
     </linearGradient>
-    <radialGradient id="halo-l2" cx="82%" cy="50%" r="34%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.09"/>
-      <stop offset="48%" stop-color="#54aeff" stop-opacity="0.04"/>
+    <radialGradient id="moon-l3" cx="82%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#6e7781" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#8c959f" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="warm-l2" cx="77%" cy="54%" r="16%">
-      <stop offset="0%" stop-color="#bf8700" stop-opacity="0.08"/>
+    <radialGradient id="rose-l3" cx="86%" cy="38%" r="18%">
+      <stop offset="0%" stop-color="#cf2249" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="horizon-l2" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="horizon-l3" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#656d76" stop-opacity="0"/>
       <stop offset="32%" stop-color="#656d76" stop-opacity="0.24"/>
       <stop offset="70%" stop-color="#24292f" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#656d76" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="arc-l2" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#0969da" stop-opacity="0.54"/>
-      <stop offset="100%" stop-color="#9a6700" stop-opacity="0.64"/>
+    <linearGradient id="arc-l3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c959f" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#57606a" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#c93654" stop-opacity="0.78"/>
     </linearGradient>
-    <clipPath id="clip-l2">
+    <clipPath id="clip-l3">
       <rect x="1" y="1" width="878" height="178" rx="12"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#clip-l2)">
-    <rect x="0" y="0" width="880" height="180" fill="url(#bg-l2)"/>
-    <rect x="0" y="0" width="880" height="180" fill="url(#halo-l2)"/>
-    <rect x="0" y="0" width="880" height="180" fill="url(#warm-l2)"/>
+  <g clip-path="url(#clip-l3)">
+    <rect x="0" y="0" width="880" height="180" fill="url(#bg-l3)"/>
+    <rect x="0" y="0" width="880" height="180" fill="url(#moon-l3)"/>
+    <rect x="0" y="0" width="880" height="180" fill="url(#rose-l3)"/>
 
-    <!-- Fine ambient dust particles -->
+    <!-- Fine dust particles -->
     <g fill="#57606a">
       <circle cx="578" cy="36" r="0.8" opacity="0.20"/>
       <circle cx="614" cy="144" r="0.9" opacity="0.18"/>
-      <circle cx="652" cy="58" r="1.1" opacity="0.30"/>
+      <circle cx="652" cy="58" r="1.05" opacity="0.28"/>
       <circle cx="680" cy="24" r="0.8" opacity="0.22"/>
-      <circle cx="720" cy="158" r="1.0" opacity="0.24"/>
-      <circle cx="758" cy="30" r="1.15" opacity="0.38"/>
-      <circle cx="804" cy="50" r="0.9" opacity="0.28"/>
-      <circle cx="830" cy="136" r="1.0" opacity="0.26"/>
+      <circle cx="720" cy="158" r="0.95" opacity="0.24"/>
+      <circle cx="758" cy="30" r="1.1" opacity="0.34"/>
+      <circle cx="804" cy="50" r="0.9" opacity="0.26"/>
+      <circle cx="830" cy="136" r="1.0" opacity="0.24"/>
       <circle cx="844" cy="70" r="0.8" opacity="0.20"/>
       <circle cx="606" cy="94" r="0.7" opacity="0.16"/>
       <circle cx="692" cy="128" r="0.8" opacity="0.18"/>
     </g>
 
-    <!-- Minimalist celestial / horizon-arc emblem -->
+    <!-- Minimalist silver-slate & crimson-rose orbital emblem -->
     <g transform="translate(728, 90)" fill="none">
       <circle cx="0" cy="0" r="74" stroke="#d0d7de" stroke-width="0.9" stroke-opacity="0.9"/>
       <circle cx="0" cy="0" r="50" stroke="#d0d7de" stroke-width="0.9" stroke-dasharray="2 5" stroke-opacity="0.95"/>
-      <circle cx="0" cy="0" r="28" stroke="url(#arc-l2)" stroke-width="1.25"/>
+      <circle cx="0" cy="0" r="28" stroke="url(#arc-l3)" stroke-width="1.2"/>
 
-      <line x1="-126" y1="0" x2="104" y2="0" stroke="url(#horizon-l2)" stroke-width="0.9"/>
+      <line x1="-126" y1="0" x2="104" y2="0" stroke="url(#horizon-l3)" stroke-width="0.9"/>
       <line x1="0" y1="-64" x2="0" y2="64" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.7"/>
 
-      <path d="M -86 24 Q -16 -52 76 -16" stroke="url(#arc-l2)" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M -86 24 Q -16 -52 76 -16" stroke="url(#arc-l3)" stroke-width="1.25" stroke-linecap="round"/>
 
       <circle cx="0" cy="0" r="3" fill="#1f2328"/>
-      <circle cx="0" cy="0" r="7" stroke="#0969da" stroke-opacity="0.35" stroke-width="1"/>
-      <circle cx="46" cy="-26" r="2.5" fill="#9a6700"/>
-      <circle cx="-39" cy="-32" r="2" fill="#ffffff" stroke="#0969da" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="7" stroke="#57606a" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="46" cy="-26" r="2.7" fill="#c93654"/>
+      <circle cx="46" cy="-26" r="6" stroke="#c93654" stroke-opacity="0.22" stroke-width="0.9"/>
+      <circle cx="-39" cy="-32" r="2" fill="#ffffff" stroke="#57606a" stroke-width="1.25"/>
       <circle cx="29" cy="41" r="1.8" fill="#ffffff" stroke="#656d76" stroke-width="1.2"/>
     </g>
 
     <!-- Left quiet editorial typography -->
-    <text x="44" y="46" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#656d76" letter-spacing="2.2">ZHANG HONGYU</text>
+    <text x="44" y="46" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#656d76" letter-spacing="2.0">@SHALLOW-DUSTY</text>
 
-    <text x="42" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="600" fill="#1f2328" letter-spacing="-0.8">Shallow-dusty</text>
+    <text x="42" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="600" fill="#1f2328" letter-spacing="-0.7">Fluoxetine Roselle</text>
 
     <text x="44" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#57606a">Small sharp tools, local-first software &amp; AI agent craft.</text>
 
